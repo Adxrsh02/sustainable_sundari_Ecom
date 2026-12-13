@@ -61,7 +61,7 @@ Voice: warm, poised, never salesy. Title Case for nav and CTAs; uppercase + wide
 ```
 app/                  routes (layout.tsx = announcement + header + <main id="main-content">), globals.css, icon.png
 components/layout/    header, nav, menu, announcement bar, smooth scroll
-components/home/      home sections (chips, hero carousel, trust strip, tagline)
+components/home/      home sections (chips, hero carousel, trust strip, shop by collection, tagline)
 components/ui/        Picture, shared primitives
 components/icons/     inline Material Symbols (weight 300) SVGs. Add icons here; never load an icon font.
 lib/                  site data (site.ts), jsonld.ts, cx.ts, images.generated.ts (generated; do not edit)
@@ -78,7 +78,7 @@ design/stitch/        Stitch exports (reference only; excluded from Tailwind sca
 - Quality: AVIF q55, WebP q75, JPEG q80. Widths: hero 400/800/1200/1600; small thumbnails sized to their CSS box ×3 at most.
 - Render with `<Picture image="key" alt="…" sizes="…" />`. Always give meaningful `alt` and an accurate `sizes`. Only the single LCP image per page gets `priority` (eager + fetchpriority=high + preload).
 - Hero is art-directed: each slide has `hero-<name>-desktop.png.png` (4:3, >=768px; widths 800/1200/1600/2400, capped at source width) and `-mobile.png.png` (4:5, <768px; 400/800/1080). Pass `image` + `mobileImage` to `<Picture>`; the LCP slide preloads both with media queries.
-- Category photos are square (`images/categories/category-<name>.png.png`, 160/320w), listed with alt text in `CATEGORIES` (`lib/site.ts`). Add larger widths before reusing them at bigger sizes.
+- Category photos are square (`images/categories/category-<name>.png.png`, 160/320/480/720w), listed with alt text in `CATEGORIES` (`lib/site.ts`). "Shop by Collection" (desktop only) uses the first four, cropped to 3:4; set `styles` there to show a count badge. Add larger widths before reusing them at bigger sizes.
 - Lighthouse Total Blocking Time on this laptop swings with host CPU speed (check `benchmarkIndex` in the report); compare runs only at similar values.
 
 ## Performance rules (target: Slow 4G, mid-range Android)

@@ -330,177 +330,297 @@ export const images = {
     ]
   },
   "categories/necklaces": {
-    "width": 320,
-    "height": 320,
+    "width": 720,
+    "height": 720,
     "dominant": "#f8e8e8",
     "avif": [
       {
-        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.fea92b98-160w.avif",
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-160w.avif",
         "w": 160
       },
       {
-        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.fea92b98-320w.avif",
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-320w.avif",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-480w.avif",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-720w.avif",
+        "w": 720
       }
     ],
     "webp": [
       {
-        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.fea92b98-160w.webp",
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-160w.webp",
         "w": 160
       },
       {
-        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.fea92b98-320w.webp",
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-320w.webp",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-480w.webp",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-720w.webp",
+        "w": 720
       }
     ],
     "jpg": [
       {
-        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.fea92b98-160w.jpg",
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-160w.jpg",
         "w": 160
       },
       {
-        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.fea92b98-320w.jpg",
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-320w.jpg",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-480w.jpg",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-necklaces-gold-pink-heart-pendant.d40a56b7-720w.jpg",
+        "w": 720
       }
     ]
   },
   "categories/earrings": {
-    "width": 320,
-    "height": 320,
+    "width": 720,
+    "height": 720,
     "dominant": "#e8d8d8",
     "avif": [
       {
-        "src": "/images/categories/category-earrings-pearl-pink-drop.25902290-160w.avif",
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-160w.avif",
         "w": 160
       },
       {
-        "src": "/images/categories/category-earrings-pearl-pink-drop.25902290-320w.avif",
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-320w.avif",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-480w.avif",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-720w.avif",
+        "w": 720
       }
     ],
     "webp": [
       {
-        "src": "/images/categories/category-earrings-pearl-pink-drop.25902290-160w.webp",
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-160w.webp",
         "w": 160
       },
       {
-        "src": "/images/categories/category-earrings-pearl-pink-drop.25902290-320w.webp",
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-320w.webp",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-480w.webp",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-720w.webp",
+        "w": 720
       }
     ],
     "jpg": [
       {
-        "src": "/images/categories/category-earrings-pearl-pink-drop.25902290-160w.jpg",
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-160w.jpg",
         "w": 160
       },
       {
-        "src": "/images/categories/category-earrings-pearl-pink-drop.25902290-320w.jpg",
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-320w.jpg",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-480w.jpg",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-earrings-pearl-pink-drop.5a0aae87-720w.jpg",
+        "w": 720
       }
     ]
   },
   "categories/bracelets": {
-    "width": 320,
-    "height": 320,
+    "width": 720,
+    "height": 720,
     "dominant": "#e8d8d8",
     "avif": [
       {
-        "src": "/images/categories/category-bracelets-gold-bangle-chain.01d072fe-160w.avif",
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-160w.avif",
         "w": 160
       },
       {
-        "src": "/images/categories/category-bracelets-gold-bangle-chain.01d072fe-320w.avif",
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-320w.avif",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-480w.avif",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-720w.avif",
+        "w": 720
       }
     ],
     "webp": [
       {
-        "src": "/images/categories/category-bracelets-gold-bangle-chain.01d072fe-160w.webp",
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-160w.webp",
         "w": 160
       },
       {
-        "src": "/images/categories/category-bracelets-gold-bangle-chain.01d072fe-320w.webp",
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-320w.webp",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-480w.webp",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-720w.webp",
+        "w": 720
       }
     ],
     "jpg": [
       {
-        "src": "/images/categories/category-bracelets-gold-bangle-chain.01d072fe-160w.jpg",
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-160w.jpg",
         "w": 160
       },
       {
-        "src": "/images/categories/category-bracelets-gold-bangle-chain.01d072fe-320w.jpg",
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-320w.jpg",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-480w.jpg",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-bracelets-gold-bangle-chain.685b49d1-720w.jpg",
+        "w": 720
       }
     ]
   },
   "categories/rings": {
-    "width": 320,
-    "height": 320,
+    "width": 720,
+    "height": 720,
     "dominant": "#e8c8c8",
     "avif": [
       {
-        "src": "/images/categories/category-rings-pink-stone-gold-band.0ebbd363-160w.avif",
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-160w.avif",
         "w": 160
       },
       {
-        "src": "/images/categories/category-rings-pink-stone-gold-band.0ebbd363-320w.avif",
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-320w.avif",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-480w.avif",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-720w.avif",
+        "w": 720
       }
     ],
     "webp": [
       {
-        "src": "/images/categories/category-rings-pink-stone-gold-band.0ebbd363-160w.webp",
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-160w.webp",
         "w": 160
       },
       {
-        "src": "/images/categories/category-rings-pink-stone-gold-band.0ebbd363-320w.webp",
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-320w.webp",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-480w.webp",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-720w.webp",
+        "w": 720
       }
     ],
     "jpg": [
       {
-        "src": "/images/categories/category-rings-pink-stone-gold-band.0ebbd363-160w.jpg",
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-160w.jpg",
         "w": 160
       },
       {
-        "src": "/images/categories/category-rings-pink-stone-gold-band.0ebbd363-320w.jpg",
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-320w.jpg",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-480w.jpg",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-rings-pink-stone-gold-band.dabea167-720w.jpg",
+        "w": 720
       }
     ]
   },
   "categories/new-in": {
-    "width": 320,
-    "height": 320,
+    "width": 720,
+    "height": 720,
     "dominant": "#f8e8e8",
     "avif": [
       {
-        "src": "/images/categories/category-new-in-jewellery-gift-set.ee7b6944-160w.avif",
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-160w.avif",
         "w": 160
       },
       {
-        "src": "/images/categories/category-new-in-jewellery-gift-set.ee7b6944-320w.avif",
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-320w.avif",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-480w.avif",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-720w.avif",
+        "w": 720
       }
     ],
     "webp": [
       {
-        "src": "/images/categories/category-new-in-jewellery-gift-set.ee7b6944-160w.webp",
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-160w.webp",
         "w": 160
       },
       {
-        "src": "/images/categories/category-new-in-jewellery-gift-set.ee7b6944-320w.webp",
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-320w.webp",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-480w.webp",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-720w.webp",
+        "w": 720
       }
     ],
     "jpg": [
       {
-        "src": "/images/categories/category-new-in-jewellery-gift-set.ee7b6944-160w.jpg",
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-160w.jpg",
         "w": 160
       },
       {
-        "src": "/images/categories/category-new-in-jewellery-gift-set.ee7b6944-320w.jpg",
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-320w.jpg",
         "w": 320
+      },
+      {
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-480w.jpg",
+        "w": 480
+      },
+      {
+        "src": "/images/categories/category-new-in-jewellery-gift-set.afbfa545-720w.jpg",
+        "w": 720
       }
     ]
   },

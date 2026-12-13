@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BrandTagline } from "@/components/home/BrandTagline";
 import { CategoryChips } from "@/components/home/CategoryChips";
 import { HeroCarousel } from "@/components/home/HeroCarousel";
+import { ShopByCollection } from "@/components/home/ShopByCollection";
 import { TrustStrip } from "@/components/home/TrustStrip";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export default function HomePage() {
       <CategoryChips />
       <HeroCarousel />
       <TrustStrip />
+      <ShopByCollection />
       <BrandTagline />
     </>
   );

@@ -38,7 +38,7 @@ A mobile-first e-commerce storefront for an Indian affordable-luxury jewellery b
 ### Roadmap
 
 - [ ] Custom domain
-- [ ] "Shop by Collection" section
+- [x] "Shop by Collection" section (desktop)
 - [ ] Product catalogue and product pages (D1)
 - [ ] Product media on R2
 - [ ] Search

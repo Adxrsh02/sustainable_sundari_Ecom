@@ -55,8 +55,8 @@ const RESPONSIVE = [
       formats: PHOTO_FORMATS,
     },
   ]),
-  // Category photos (square). Chips render at 54 CSS px; add larger widths here when a bigger
-  // section (e.g. "Shop by Collection") reuses them.
+  // Category photos (square). Chips render at 54 CSS px. "Shop by Collection" crops them to 3:4,
+  // so they render as wide as the card is tall (up to 360 CSS px).
   ...[
     ["necklaces", "necklaces-gold-pink-heart-pendant"],
     ["earrings", "earrings-pearl-pink-drop"],
@@ -68,7 +68,7 @@ const RESPONSIVE = [
     src: `categories/category-${c}.png.png`,
     dir: "categories",
     name: `category-${name}`,
-    widths: [160, 320],
+    widths: [160, 320, 480, 720],
     formats: PHOTO_FORMATS,
   })),
   {

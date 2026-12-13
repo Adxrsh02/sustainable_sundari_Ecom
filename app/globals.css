@@ -148,6 +148,26 @@
   .nav-link[data-active]::after {
     transform: scaleX(1);
   }
+
+  /* "Shop by Collection" cards: the same underline on "Explore", triggered by the whole card. */
+  .collection-explore {
+    position: relative;
+  }
+  .collection-explore::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -2px;
+    height: 1.5px;
+    background-color: var(--color-primary-magenta);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 250ms var(--ease-silk);
+  }
+  .group:hover .collection-explore::after,
+  .group:focus-visible .collection-explore::after {
+    transform: scaleX(1);
+  }
 }
 
 /* Lenis (inlined from lenis/dist/lenis.css so no extra stylesheet is requested). */

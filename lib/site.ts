@@ -36,9 +36,11 @@ export type Category = {
   image: ImageKey;
   alt: string;
   highlight?: boolean;
+  /** Number of styles in the category. Leave unset until real data exists. */
+  styles?: number;
 };
 
-/** Used by the mobile chips row; reuse for "Shop by Collection". */
+/** Used by the mobile chips row and, via COLLECTIONS, by "Shop by Collection". */
 export const CATEGORIES: readonly Category[] = [
   {
     href: "/necklaces",
@@ -72,6 +74,9 @@ export const CATEGORIES: readonly Category[] = [
     highlight: true,
   },
 ];
+
+/** Product categories shown as cards ("New In" is an edit, not a collection). */
+export const COLLECTIONS = CATEGORIES.filter((category) => category.href !== "/new-arrivals");
 
 export type HeroCta = { href: string; label: string; variant: "primary" | "secondary" };
 
