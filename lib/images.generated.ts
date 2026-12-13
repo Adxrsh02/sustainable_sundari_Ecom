@@ -624,6 +624,574 @@ export const images = {
       }
     ]
   },
+  "products/everheart-necklace": {
+    "width": 1122,
+    "height": 1388,
+    "dominant": "#c8a888",
+    "avif": [
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/everheart-necklace/everheart-necklace.04748f47-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/aura-ear-stack": {
+    "width": 1122,
+    "height": 1392,
+    "dominant": "#180808",
+    "avif": [
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/aura-ear-stack/aura-ear-stack.da350f47-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/golden-kada-edit": {
+    "width": 1122,
+    "height": 1393,
+    "dominant": "#f8d8c8",
+    "avif": [
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/golden-kada-edit/golden-kada-edit.5e4dd2a2-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/pear-leaf-earrings": {
+    "width": 1122,
+    "height": 1387,
+    "dominant": "#d8b898",
+    "avif": [
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/pear-leaf-earrings/pear-leaf-earrings.90872418-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/ocean-whisper-charm-necklace": {
+    "width": 1122,
+    "height": 1388,
+    "dominant": "#e8c8a8",
+    "avif": [
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/ocean-whisper-charm-necklace/ocean-whisper-charm-necklace.fdd07f42-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/golden-flutter-charm-ring": {
+    "width": 1122,
+    "height": 1389,
+    "dominant": "#d8a878",
+    "avif": [
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/golden-flutter-charm-ring/golden-flutter-charm-ring.cec52689-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/luna-drop-lariat-necklace": {
+    "width": 1122,
+    "height": 1393,
+    "dominant": "#d8b898",
+    "avif": [
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/luna-drop-lariat-necklace/luna-drop-lariat-necklace.a00a48c2-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
+  "products/aurora-glow-ring": {
+    "width": 1122,
+    "height": 1381,
+    "dominant": "#d8b898",
+    "avif": [
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-200w.avif",
+        "w": 200
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-400w.avif",
+        "w": 400
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-600w.avif",
+        "w": 600
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-800w.avif",
+        "w": 800
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-1122w.avif",
+        "w": 1122
+      }
+    ],
+    "webp": [
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-200w.webp",
+        "w": 200
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-400w.webp",
+        "w": 400
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-600w.webp",
+        "w": 600
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-800w.webp",
+        "w": 800
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-1122w.webp",
+        "w": 1122
+      }
+    ],
+    "jpg": [
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-200w.jpg",
+        "w": 200
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-400w.jpg",
+        "w": 400
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-600w.jpg",
+        "w": 600
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-800w.jpg",
+        "w": 800
+      },
+      {
+        "src": "/images/products/aurora-glow-ring/aurora-glow-ring.9080d843-1122w.jpg",
+        "w": 1122
+      }
+    ]
+  },
   "brand/logo": {
     "width": 800,
     "height": 800,

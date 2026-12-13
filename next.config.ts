@@ -20,6 +20,14 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // Category pages moved under /collections.
+  async redirects() {
+    return ["necklaces", "earrings", "bracelets", "rings"].map((category) => ({
+      source: `/${category}`,
+      destination: `/collections/${category}`,
+      permanent: true,
+    }));
+  },
   // Applies to `next start`. On Workers, static assets get headers from public/_headers.
   async headers() {
     return [{ source: "/images/:path*", headers: [{ key: "Cache-Control", value: IMMUTABLE }] }];

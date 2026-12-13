@@ -39,11 +39,12 @@ A mobile-first e-commerce storefront for an Indian affordable-luxury jewellery b
 
 - [ ] Custom domain
 - [x] "Shop by Collection" section (desktop)
-- [ ] Product catalogue and product pages (D1)
+- [x] Demo catalogue, category and product pages, new arrivals
+- [x] Cart, wishlist, demo checkout (no payments) and typo-tolerant search
+- [ ] Product catalogue on D1
 - [ ] Product media on R2
-- [ ] Search
 - [ ] Sign in with Google (Auth.js)
-- [ ] Wishlist and cart (the header counts are placeholders today)
+- [ ] Server-side cart and wishlist for signed-in shoppers
 - [ ] Checkout with Razorpay and Cash on Delivery
 - [ ] Order history and admin tools
 - [ ] Sitemap and robots.txt

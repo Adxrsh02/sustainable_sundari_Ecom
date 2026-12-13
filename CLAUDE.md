@@ -63,8 +63,10 @@ app/                  routes (layout.tsx = announcement + header + <main id="mai
 components/layout/    header, nav, menu, announcement bar, smooth scroll
 components/home/      home sections (chips, hero carousel, trust strip, shop by collection, tagline)
 components/ui/        Picture, shared primitives
+components/product|pdp|cart|wishlist|checkout|search/  shopping UI (client components only where needed)
 components/icons/     inline Material Symbols (weight 300) SVGs. Add icons here; never load an icon font.
-lib/                  site data (site.ts), jsonld.ts, cx.ts, images.generated.ts (generated; do not edit)
+lib/                  products.ts (the only door to product data), store.ts (cart/wishlist), search.ts, pricing.ts, site.ts, images.generated.ts (generated; do not edit)
+db/schema.sql         future D1 table, mirrors the Product type (not applied)
 images/               SOURCE photos (not in git, 76 MB; keep a backup). Replace a file here, then run `pnpm optimize-images`.
 public/images/        GENERATED AVIF/WebP/JPEG (committed), served with 1-year immutable cache
 scripts/              optimize-images.mjs
@@ -80,6 +82,15 @@ design/stitch/        Stitch exports (reference only; excluded from Tailwind sca
 - Hero is art-directed: each slide has `hero-<name>-desktop.png.png` (4:3, >=768px; widths 800/1200/1600/2400, capped at source width) and `-mobile.png.png` (4:5, <768px; 400/800/1080). Pass `image` + `mobileImage` to `<Picture>`; the LCP slide preloads both with media queries.
 - Category photos are square (`images/categories/category-<name>.png.png`, 160/320/480/720w), listed with alt text in `CATEGORIES` (`lib/site.ts`). "Shop by Collection" (desktop only) uses the first four, cropped to 3:4; set `styles` there to show a count badge. Add larger widths before reusing them at bigger sizes.
 - Lighthouse Total Blocking Time on this laptop swings with host CPU speed (check `benchmarkIndex` in the report); compare runs only at similar values.
+
+## Shop
+
+- Demo catalogue: `lib/products.data.ts`. UI reads it only through the async functions in `lib/products.ts`, so D1 can replace it.
+- Product photos: `images/Items/<Name>.avif` → `public/images/products/<slug>/` (200-1200w), registered in `scripts/optimize-images.mjs`.
+- Client code never imports `lib/products.ts` (it pulls in the image manifest). Pass it a `ProductSummary` (`lib/types.ts`) instead.
+- Cart and wishlist: `lib/store.ts` (localStorage, empty on the server, so no hydration mismatch). Overlays open through `lib/ui.ts` and load lazily (`components/cart/ShopOverlays.tsx`).
+- Prices and totals come from `lib/pricing.ts`; the checkout server action re-prices from the catalogue and never trusts client prices.
+- Payments plug into `lib/payments.ts` (server only). Nothing is charged or stored today.
 
 ## Performance rules (target: Slow 4G, mid-range Android)
 

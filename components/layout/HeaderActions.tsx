@@ -1,9 +1,14 @@
-import type { ReactNode } from "react";
+"use client";
+
+import Link from "next/link";
 import { FavoriteIcon, PersonIcon, SearchIcon, ShoppingBagIcon } from "@/components/icons";
-import { PLACEHOLDER_COUNTS } from "@/lib/site";
+import { useCart, useWishlist } from "@/lib/store";
+import { setOverlay } from "@/lib/ui";
 import { iconButtonClass } from "./iconButtonClass";
 
+/** Absolutely positioned, so appearing after hydration moves nothing. */
 function Badge({ count }: { count: number }) {
+  if (count === 0) return null;
   return (
     <span
       aria-hidden="true"
@@ -14,47 +19,48 @@ function Badge({ count }: { count: number }) {
   );
 }
 
-function IconButton({
-  label,
-  className = "",
-  children,
-}: {
-  label: string;
-  className?: string;
-  children: ReactNode;
-}) {
-  // Placeholders until search / account / wishlist / cart exist.
-  return (
-    <button
-      type="button"
-      aria-label={label}
-      className={`${iconButtonClass} ${className || "inline-flex"}`}
-    >
-      {children}
-    </button>
-  );
-}
-
 const items = (n: number) => `${n} ${n === 1 ? "item" : "items"}`;
 
 export function HeaderActions() {
-  const { wishlist, cart } = PLACEHOLDER_COUNTS;
+  const cart = useCart().reduce((sum, line) => sum + line.qty, 0);
+  const wishlist = useWishlist().length;
   return (
     <div className="flex shrink-0 items-center xl:gap-1">
-      <IconButton label="Search jewellery">
+      <button
+        type="button"
+        aria-label="Search jewellery"
+        aria-haspopup="dialog"
+        aria-keyshortcuts="Control+K Meta+K"
+        onClick={() => setOverlay("search")}
+        className={`${iconButtonClass} inline-flex`}
+      >
         <SearchIcon />
-      </IconButton>
-      <IconButton label="My account" className="hidden xl:inline-flex">
+      </button>
+      <Link
+        href="/account"
+        aria-label="My account"
+        className={`${iconButtonClass} hidden xl:inline-flex`}
+      >
         <PersonIcon />
-      </IconButton>
-      <IconButton label={`Wishlist, ${items(wishlist)}`}>
+      </Link>
+      <Link
+        href="/wishlist"
+        aria-label={`Wishlist, ${items(wishlist)}`}
+        className={`${iconButtonClass} inline-flex`}
+      >
         <FavoriteIcon />
         <Badge count={wishlist} />
-      </IconButton>
-      <IconButton label={`Shopping bag, ${items(cart)}`}>
+      </Link>
+      <button
+        type="button"
+        aria-label={`Shopping bag, ${items(cart)}`}
+        aria-haspopup="dialog"
+        onClick={() => setOverlay("cart")}
+        className={`${iconButtonClass} inline-flex`}
+      >
         <ShoppingBagIcon />
         <Badge count={cart} />
-      </IconButton>
+      </button>
     </div>
   );
 }

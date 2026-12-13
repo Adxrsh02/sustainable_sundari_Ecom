@@ -13,10 +13,10 @@ export type NavItem = { href: string; label: string };
 
 export const NAV: readonly NavItem[] = [
   { href: "/", label: "Home" },
-  { href: "/necklaces", label: "Necklaces" },
-  { href: "/earrings", label: "Earrings" },
-  { href: "/bracelets", label: "Bracelets" },
-  { href: "/rings", label: "Rings" },
+  { href: "/collections/necklaces", label: "Necklaces" },
+  { href: "/collections/earrings", label: "Earrings" },
+  { href: "/collections/bracelets", label: "Bracelets" },
+  { href: "/collections/rings", label: "Rings" },
   { href: "/new-arrivals", label: "New Arrivals" },
   { href: "/about", label: "About" },
 ];
@@ -26,9 +26,6 @@ export const ANNOUNCEMENTS = [
   "FESTIVE EDIT IS LIVE ✨",
   "COD AVAILABLE ACROSS INDIA",
 ] as const;
-
-/** Placeholder counts until cart/wishlist state exists (values match Stitch). */
-export const PLACEHOLDER_COUNTS = { wishlist: 2, cart: 1 } as const;
 
 export type Category = {
   href: string;
@@ -43,25 +40,25 @@ export type Category = {
 /** Used by the mobile chips row and, via COLLECTIONS, by "Shop by Collection". */
 export const CATEGORIES: readonly Category[] = [
   {
-    href: "/necklaces",
+    href: "/collections/necklaces",
     label: "Necklaces",
     image: "categories/necklaces",
     alt: "Gold necklace with pink heart pendant",
   },
   {
-    href: "/earrings",
+    href: "/collections/earrings",
     label: "Earrings",
     image: "categories/earrings",
     alt: "Gold drop earrings with pearls and pink teardrop stones",
   },
   {
-    href: "/bracelets",
+    href: "/collections/bracelets",
     label: "Bracelets",
     image: "categories/bracelets",
     alt: "Gold bangle and dainty chain bracelet with pink stones",
   },
   {
-    href: "/rings",
+    href: "/collections/rings",
     label: "Rings",
     image: "categories/rings",
     alt: "Gold ring with an oval pink stone beside a plain gold band",
@@ -100,7 +97,6 @@ export type HeroSlideData = {
   focus: string;
 };
 
-// Temporary CTA targets until collection pages exist.
 export const HERO_SLIDES: readonly HeroSlideData[] = [
   {
     id: "festive-edit",
@@ -111,7 +107,7 @@ export const HERO_SLIDES: readonly HeroSlideData[] = [
     body: "Handpicked festive jewellery that feels like you.",
     ctas: [
       { href: "/new-arrivals", label: "Shop Festive", variant: "primary" },
-      { href: "/necklaces", label: "Explore Collection", variant: "secondary" },
+      { href: "/collections", label: "Explore Collection", variant: "secondary" },
     ],
     image: "hero/festive-edit",
     mobileImage: "hero/festive-edit-mobile",
@@ -124,7 +120,7 @@ export const HERO_SLIDES: readonly HeroSlideData[] = [
     kicker: "Everyday Elegance",
     title: "Strong. Real. Beautiful.",
     body: "Lightweight daily-wear pieces under ₹999.",
-    ctas: [{ href: "/earrings", label: "Shop Daily Wear", variant: "primary" }],
+    ctas: [{ href: "/collections/earrings", label: "Shop Daily Wear", variant: "primary" }],
     image: "hero/everyday-elegance",
     mobileImage: "hero/everyday-elegance-mobile",
     alt: "Smiling woman in a white linen shirt wearing layered gold pendant chains and small gold hoops beside a sunlit window",

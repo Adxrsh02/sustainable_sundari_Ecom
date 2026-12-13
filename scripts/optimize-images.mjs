@@ -71,6 +71,24 @@ const RESPONSIVE = [
     widths: [160, 320, 480, 720],
     formats: PHOTO_FORMATS,
   })),
+  // Product photos (about 4:5), one folder per product. 200w serves cart/search thumbnails, 600w the home carousel on phones.
+  ...[
+    ["everheart-necklace", "Everheart Necklace"],
+    ["aura-ear-stack", "Aura Ear Stack"],
+    ["golden-kada-edit", "Golden Kada Edit"],
+    ["pear-leaf-earrings", "Pear Leaf Earrings"],
+    ["ocean-whisper-charm-necklace", "Ocean Whisper Charm Necklace"],
+    ["golden-flutter-charm-ring", "Golden Flutter Charm Ring"],
+    ["luna-drop-lariat-necklace", "Luna Drop Lariat Necklace"],
+    ["aurora-glow-ring", "Aurora Glow Ring"],
+  ].map(([slug, file]) => ({
+    key: `products/${slug}`,
+    src: `Items/${file}.avif`,
+    dir: `products/${slug}`,
+    name: slug,
+    widths: [200, 400, 600, 800, 1200],
+    formats: PHOTO_FORMATS,
+  })),
   {
     key: "brand/logo",
     src: "Sustainable_Sundari_logo.jpg",
@@ -173,14 +191,11 @@ for (const item of RESPONSIVE) {
 
 // Remove stale generated files.
 let removed = 0;
-for (const sub of await readdir(OUT, { withFileTypes: true })) {
-  if (!sub.isDirectory()) continue;
-  for (const f of await readdir(path.join(OUT, sub.name))) {
-    const abs = path.join(OUT, sub.name, f);
-    if (!expected.has(abs)) {
-      await rm(abs);
-      removed++;
-    }
+for (const entry of await readdir(OUT, { withFileTypes: true, recursive: true })) {
+  const abs = path.join(entry.parentPath, entry.name);
+  if (entry.isFile() && entry.parentPath !== OUT && !expected.has(abs)) {
+    await rm(abs);
+    removed++;
   }
 }
 

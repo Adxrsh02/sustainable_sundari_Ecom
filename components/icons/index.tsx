@@ -65,3 +65,49 @@ export const PauseIcon = make(
 export const PlayIcon = make(
   "M340-238.39v-487.68l383.07 243.84L340-238.39Zm45.39-243.84Zm0 161 253.99-161-253.99-161v322Z",
 );
+
+/** The outer outline of FavoriteIcon, filled: the "saved" state. */
+export const FavoriteFilledIcon = make(
+  "m480-147.54-31.77-28.92q-103.07-94.43-170.27-162.56-67.19-68.13-106.84-120.94-39.66-52.81-55.39-95.38Q100-597.9 100-640.69q0-82.3 55.5-137.8Q211-834 292.69-834q55.85 0 103.58 28.16Q444-777.69 480-724q40.46-55.92 86.83-82.96Q613.2-834 667.31-834q81.69 0 137.19 55.51 55.5 55.5 55.5 137.8 0 42.79-15.73 85.35-15.73 42.57-55.34 95.3-39.61 52.72-106.85 120.93-67.24 68.22-170.31 162.65L480-147.54Z",
+);
+
+/** Thin line icons drawn on a 24px grid, matching the weight of the set above. */
+function line(d: string) {
+  return function Icon({ size = 24, ...props }: IconProps) {
+    return (
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        width={size}
+        height={size}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={1.4}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+        focusable="false"
+        {...props}
+      >
+        <path d={d} />
+      </svg>
+    );
+  };
+}
+
+export const PlusIcon = line("M12 5v14M5 12h14");
+export const MinusIcon = line("M5 12h14");
+export const TrashIcon = line("M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5");
+export const CheckIcon = line("m5 12.5 4.5 4.5L19 7.5");
+export const ShareIcon = line(
+  "M15.5 6.5 8.5 10.7M8.5 13.3l7 4.2M18 3a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM6 9.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM18 16a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z",
+);
+export const GiftIcon = line(
+  "M4 11v9h16v-9M3 7h18v4H3zM12 7v13M12 7C10 7 7.5 6 7.5 4.5S10 2.5 12 7c2-4.500 4.500-4 4.500-2.500S14 7 12 7Z",
+);
+export const TagIcon = line("M4 4h7l9 9-7 7-9-9V4Zm4.500 4.500h.010");
+export const DropIcon = line(
+  "M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11Zm-2.500 11.500A2.500 2.500 0 0 0 12 17",
+);
+export const SparkleIcon = line("M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2 2-7Z");
+export const ZoomIcon = line("M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14Zm5 12 4.500 4.500M11 8v6M8 11h6");

@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Great_Vibes, Playfair_Display, Poppins } from "next/font/google";
+import { CartAnnouncer } from "@/components/cart/CartAnnouncer";
+import { ShopOverlays } from "@/components/cart/ShopOverlays";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
 import { Header } from "@/components/layout/Header";
 import { SkipLink } from "@/components/layout/SkipLink";
@@ -84,6 +86,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="main-content" tabIndex={-1} className="outline-none">
           {children}
         </main>
+        <ShopOverlays />
+        <CartAnnouncer />
         <SmoothScroll />
         <script
           type="application/ld+json"
