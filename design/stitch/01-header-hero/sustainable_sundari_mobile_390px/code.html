@@ -1,0 +1,457 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainable Sundari by Sayra — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-magenta': '#C2187A',
+        'on-primary-magenta': '#FFFFFF',
+        'deep-berry': '#8E1A5C',
+        'on-deep-berry': '#FFFFFF',
+        'blush-pink': '#F8D7E3',
+        'on-blush-pink': '#1F1A1D',
+        'petal-mist': '#FDF1F5',
+        'on-petal-mist': '#1F1A1D',
+        'ivory-white': '#FFFFFF',
+        'on-ivory-white': '#1F1A1D',
+        'ink-black': '#1F1A1D',
+        'champagne-gold': '#C9A46A',
+        'muted-plum': '#534248',
+        'subtle-rose': '#6C5A60',
+        'rose-hairline': '#F5DCE3',
+        'blush-border': '#D8C0C8',
+        'light-primary': '#C2187A',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#8E1A5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1F1A1D',
+        'light-surface-container-low': '#FDF1F5',
+        'light-surface-container': '#F8D7E3',
+        'light-outline': '#A39097',
+        'light-outline-variant': '#F5DCE3',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'script': ['"Great Vibes"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-accent': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'script-sm': ['20px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-caps': ['12px', { lineHeight: '16px', letterSpacing: '1.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'nav-underline': '250ms',
+        'hero-slide': '600ms',
+        'ken-burns': '7000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'nav-underline': '0ms',
+        'hero-slide': '0ms',
+        'ken-burns': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'nav-underline': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'ken-burns': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.06); }
+    }
+    .hero-slide.is-active .hero-ken-burns {
+      animation: kenBurns 7s ease-out forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slide.is-active .hero-ken-burns { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-ivory-white text-ink-black font-body antialiased selection:bg-blush-pink selection:text-deep-berry">
+  <div class="min-h-[884px] flex flex-col bg-ivory-white relative overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. ANNOUNCEMENT BAR (32px, Primary Magenta, auto-rotating) -->
+    <div role="region" aria-label="Store announcements" data-component-id="banner-info" data-component-type="banner" data-component-variant="info" class="w-full min-h-[32px] px-4 py-1.5 bg-primary-magenta text-on-primary-magenta flex items-center justify-center text-center relative z-50">
+      <p id="announcement-text" data-design-text-token="label-caps" class="font-label text-label-caps uppercase transition-opacity duration-state-change ease-state-change">FREE SHIPPING ON ORDERS ABOVE ₹499</p>
+    </div>
+
+    <!-- 2. STICKY MOBILE HEADER (390px) -->
+    <header id="site-header" class="sticky top-0 z-40 w-full bg-ivory-white border-b border-rose-hairline transition-shadow duration-state-change ease-state-change">
+      <div class="px-3 h-16 flex items-center justify-between gap-2">
+        <!-- Left: Hamburger -->
+        <button id="menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change shrink-0">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+        </button>
+
+        <!-- Center: Logo "Sustainable Sundari" with tiny diamond -->
+        <a href="#" aria-label="Sustainable Sundari by Sayra Home" class="flex flex-col items-center justify-center leading-none py-1 shrink-0">
+          <span data-design-text-token="script-sm" class="font-script text-script-sm text-deep-berry -mb-1">Sustainable</span>
+          <span class="inline-flex items-center gap-1">
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary-magenta tracking-tight">Sundari</span>
+            <svg width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="shrink-0">
+              <path d="M6 0.5L11.5 6L6 11.5L0.5 6L6 0.5Z" stroke="#C9A46A" stroke-width="1.2" fill="#FDF1F5"></path>
+            </svg>
+          </span>
+        </a>
+
+        <!-- Right: Search, Heart (Wishlist), Bag (Cart) -->
+        <div class="flex items-center shrink-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search jewellery" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">search</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist, 2 items" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">favorite</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1.5 right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-primary-magenta text-on-primary-magenta tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md leading-none">2</span>
+            </span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag, 1 item" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1.5 right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-primary-magenta text-on-primary-magenta tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md leading-none">1</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Slide-Down Nav Drawer -->
+      <nav id="mobile-nav-drawer" aria-label="Mobile navigation" hidden class="border-t border-rose-hairline bg-ivory-white px-4 py-4 flex flex-col gap-1">
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-primary-magenta bg-petal-mist">Home</a>
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-ink-black hover:bg-petal-mist hover:text-deep-berry">Necklaces</a>
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-ink-black hover:bg-petal-mist hover:text-deep-berry">Earrings</a>
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-ink-black hover:bg-petal-mist hover:text-deep-berry">Bracelets</a>
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-ink-black hover:bg-petal-mist hover:text-deep-berry">Rings</a>
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-ink-black hover:bg-petal-mist hover:text-deep-berry">New Arrivals</a>
+        <a href="#" class="py-2.5 px-3 rounded-sm font-label text-label-lg text-ink-black hover:bg-petal-mist hover:text-deep-berry">About</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- 3. HORIZONTALLY SCROLLABLE ROUND CATEGORY CHIPS -->
+      <section aria-label="Jewellery categories" class="bg-ivory-white py-3.5 border-b border-rose-hairline">
+        <div class="flex items-center gap-4 overflow-x-auto no-scrollbar px-4">
+          <a href="#" class="flex flex-col items-center gap-1.5 shrink-0 group">
+            <span class="w-16 h-16 rounded-full bg-blush-pink p-1 border border-champagne-gold/50 overflow-hidden transition-transform duration-state-change group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTujNydJwpGGeOiIe9EdUYs4tWDzb4XBCXuKptwB_LTVJMPEw-W1pXaDlHBqVd2mGnjBqhMB17o98UOaQxNmMoEXCyLorPgTi24xIH9Gp0iKAGyB1x5oB_Xp-UgLfJvGHnKEWbrA9ZudYMi6nBp14i0Y7MtxCW29O92vyPft2G0-p0xcYSMH1YX0AnAgBfo08KM8rMsJgGeLjKloMEXoQrz_6I1NGHgncFyAtxRyDVXQ_l1DSpZg" alt="Necklaces" class="w-full h-full object-cover rounded-full">
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black">Necklaces</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-1.5 shrink-0 group">
+            <span class="w-16 h-16 rounded-full bg-blush-pink p-1 border border-champagne-gold/50 overflow-hidden transition-transform duration-state-change group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbqkj490Eqhtt4UTD-9mgOwCfycWIJQijjPO0zasNvdfaXGGNJEX5aZRjM_MODVYXYQ5rRRJiNc-TgloltioHLzXUwl08WwGLKp1eZMsipolf3sPyLqu90DpBhmv2lSR90jThHiX-rKUywwORjFn355KAYdl7LNhhA6U8Acbpk6wFnFXpSQr5Cca09by2DnFv9aynr_a2VIeU7DXBoMq8Rq6X1omvlbBUFV2ATi0oe0fm6E5zC" alt="Earrings" class="w-full h-full object-cover rounded-full">
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black">Earrings</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-1.5 shrink-0 group">
+            <span class="w-16 h-16 rounded-full bg-blush-pink p-1 border border-champagne-gold/50 overflow-hidden transition-transform duration-state-change group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqeQNyjVoXSqJC-6sLo98qEvu-bS9O1jfBPdhr_itMzL0jrn7aPwRJCLhUnW57gD2hnKzaR_MX_LpR6WndEnjRkALsuNr8IX2QZQTHEl-lA1vxKXq2XYxXbFH_3Q2nrz_eoBXHnZL2vLJvvgxtNDBWK_f8B-lDgbH7LoJmgTQJO2mBeEN5euvZNl9HABD-CTyqOumxiDRYKyQXVTdRJ4JXRhCcYYEw_Ir_sNytlLse4PhvRUn6DA" alt="Bracelets" class="w-full h-full object-cover rounded-full">
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black">Bracelets</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-1.5 shrink-0 group">
+            <span class="w-16 h-16 rounded-full bg-blush-pink p-1 border border-champagne-gold/50 overflow-hidden transition-transform duration-state-change group-hover:scale-105">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrh2l7iT7axcOO-HGgDX4-q-BOw_MzQtKYAhNK1M21BRIejqWsj2DbiP70SXUMqlOP2Q8RHzw_61XzjnEF0KaBk8FuMIyC9DQxwq4vE6Lu-W0a3YSHkiAbp-NiqRcEugI3Qtu7bLibOjnqsfzcLWAi1pfqpYSYL5ZxwwdQBYQmE0uQCUtWumL75_enV54BpLVN-a6kWkhG2H0v6lwOBUuzT0LbrajjL6UhHtPu0Xa7boI" alt="Rings" class="w-full h-full object-cover rounded-full">
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black">Rings</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-1.5 shrink-0 group">
+            <span class="w-16 h-16 rounded-full bg-blush-pink p-1 border border-champagne-gold/50 overflow-hidden transition-transform duration-state-change group-hover:scale-105 relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8gp2-clFKqkKsTF5c06iqJyzMxPZqzvG_V26Q5K-20J3YUyRhdWs57ZangN4r8U9wjV1bbz-KiM-lGZJGz8taQ3EAZUNvA4n41HwmNDuI6CBhL0cQIeK5U2jDCw-ih_QdBS7juU8pYsz8bb13NyvTVA9oMdvZbDjg7Gb-Jwd9qoDWFoZ4DyP47GXdGGP6v1HZ6mmkvNUnyrRN-VqXhWi_xuSjUIn7EhG-7dW9HucXWDgR" alt="New In" class="w-full h-full object-cover rounded-full">
+            </span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-deep-berry">New In</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4. HERO BANNER CAROUSEL (4:5 aspect ratio on mobile, 3 slides, swipeable) -->
+      <section aria-label="Featured collections" class="relative w-full overflow-hidden bg-petal-mist">
+        <!-- Faint botanical leaf line-art decoration (8% opacity) -->
+        <svg class="pointer-events-none absolute top-3 right-3 w-36 h-36 opacity-[0.08] z-10" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+          <path d="M140 20C105 28 76 58 64 96M64 96C88 86 108 66 118 42M64 96C48 76 42 54 46 32M64 96L36 138" stroke="#C2187A" stroke-width="1.2" stroke-linecap="round"></path>
+          <path d="M98 62C115 62 132 52 142 38" stroke="#C9A46A" stroke-width="1" stroke-linecap="round"></path>
+        </svg>
+
+        <div id="hero-carousel" class="relative w-full aspect-[4/5] touch-pan-y">
+          <!-- Slide 1: The Festive Edit -->
+          <article class="hero-slide is-active absolute inset-0 transition-all duration-hero-slide ease-hero-slide opacity-100 translate-x-0 z-10">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDttdsNbraRIBwyin-buLoiIKXnI0KjSgAMx6huYuaXwpx_0__n3GwuehRrbdouRGN-a8cBmvxtgZlTRB4y6QjHQDBNUurCljazXvhofAAGRIRi8iaYUpQ6JA2Z3mX7fV9N77K1ug4OcSDTF5qdCNIEoBtjyDN8uquxEWPmgt8lkF6FWhGwEirHg3ymk-g14-IlqktAOejvMNDjU18DkdycWB-rJ0lAf3EJHCWwSWbtSL5imYYgpjAOc60" alt="Indian woman in blush pink saree wearing a gemstone necklace" class="hero-ken-burns w-full h-full object-cover object-[72%_20%]">
+            <!-- Soft bottom-left blush gradient for crisp readability -->
+            <div class="absolute inset-0 bg-gradient-to-t from-petal-mist via-petal-mist/85 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 px-5 pb-12 pt-16 flex flex-col items-start gap-2.5">
+              <span data-design-text-token="script-accent" class="font-script text-script-accent text-primary-magenta leading-none">new</span>
+              <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-deep-berry text-balance">
+                Shine in Every Celebration
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-black text-pretty max-w-prose">
+                Handpicked festive jewellery that feels like you.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="#" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 rounded-full bg-primary-magenta text-on-primary-magenta hover:bg-deep-berry transition-colors duration-state-change ease-state-change shadow-sm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Festive</span>
+                </a>
+                <a href="#" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-full bg-ivory-white text-deep-berry border border-deep-berry hover:bg-petal-mist transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Collection</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: Everyday Elegance -->
+          <article class="hero-slide absolute inset-0 transition-all duration-hero-slide ease-hero-slide opacity-0 translate-x-6 pointer-events-none z-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5PGBXQEZfVjd5p7Mq1bWGU9kXFih1Z8V8rYWnNZMJp2HtRJIrhHMuGtlZa8ifOLaSiC7Xop3PGqCrbRNvKVuVehDD4A7pbFcGDxZ-PXtqY3zwsLvjzTaz9oNC_xmxzMQB86LmIkzZMPgFA4yL7h5ZjCG66p0AWk0xEu3ebQpYgwg6EsVKmNrBH93EbjynfsUsnPFypVBKtfaf0hxzEwl6mLjx9Fg9DQHxhXiL_DWVnvtCVHanaEvS6I_RtTdvAA" alt="Close-up of dainty gold-tone layered necklaces and huggie earrings" class="hero-ken-burns w-full h-full object-cover object-[75%_25%]">
+            <div class="absolute inset-0 bg-gradient-to-t from-petal-mist via-petal-mist/85 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 px-5 pb-12 pt-16 flex flex-col items-start gap-2.5">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-primary-magenta">Everyday Elegance</span>
+              <h2 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-deep-berry text-balance">
+                Strong. Real. Beautiful.
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-black text-pretty max-w-prose">
+                Lightweight daily-wear pieces under ₹999.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="#" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 rounded-full bg-primary-magenta text-on-primary-magenta hover:bg-deep-berry transition-colors duration-state-change ease-state-change shadow-sm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Daily Wear</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: Gift Her Sparkle -->
+          <article class="hero-slide absolute inset-0 transition-all duration-hero-slide ease-hero-slide opacity-0 translate-x-6 pointer-events-none z-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDleci--5c114RrgNujPmSb1sKoYta2u0jMKiachtuIecUBDAo63QhkdIHujaQqm7VB7V_Q_4Xvf0IVASIY0T5Qkwum3quw3o470Hb1sRiWzmNPpK9s79v521l4Z4jldXCgUt_r0c8RXYqkZT1ZAeb6qaXFQ1xZM8uSCWKIz5jTFm-n2pfjb7D4MvHwqJdS_PHHF7MDYuWPoVYkLuF2pNZm_SkWBZO5_4Ong2MqKuM79pHwY0DgFV46eZ3n" alt="Jewellery flat-lay on blush satin with rose petals and gift box" class="hero-ken-burns w-full h-full object-cover object-center">
+            <div class="absolute inset-0 bg-gradient-to-t from-petal-mist via-petal-mist/85 to-transparent"></div>
+            <div class="absolute inset-x-0 bottom-0 px-5 pb-12 pt-16 flex flex-col items-start gap-2.5">
+              <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-primary-magenta">Gift Her Sparkle</span>
+              <h2 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile text-deep-berry text-balance">
+                Gifts She&#39;ll Treasure
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-ink-black text-pretty max-w-prose">
+                Skin-safe, anti-tarnish, beautifully packed.
+              </p>
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="#" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 rounded-full bg-primary-magenta text-on-primary-magenta hover:bg-deep-berry transition-colors duration-state-change ease-state-change shadow-sm">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Gifts</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pill-shaped progress dots bottom-left -->
+          <div class="absolute bottom-4 left-5 z-20 flex items-center gap-2" role="tablist" aria-label="Hero slides">
+            <button type="button" role="tab" aria-selected="true" aria-label="Slide 1: The Festive Edit" data-slide-dot="0" class="h-2 w-7 rounded-full bg-primary-magenta transition-all duration-state-change"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Slide 2: Everyday Elegance" data-slide-dot="1" class="h-2 w-2 rounded-full bg-blush-border transition-all duration-state-change"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Slide 3: Gift Her Sparkle" data-slide-dot="2" class="h-2 w-2 rounded-full bg-blush-border transition-all duration-state-change"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. TRUST STRIP (directly under hero, Petal Mist background, horizontally scrollable) -->
+      <section aria-label="Brand promises" class="bg-petal-mist border-y border-rose-hairline py-4">
+        <div class="flex items-center gap-4 overflow-x-auto no-scrollbar px-4">
+          <div class="flex items-center gap-2.5 shrink-0 pr-2">
+            <span class="material-symbols-outlined text-[20px] text-primary-magenta" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black whitespace-nowrap">Free Shipping above ₹499</span>
+          </div>
+          <span class="h-4 w-px bg-champagne-gold/50 shrink-0" aria-hidden="true"></span>
+          <div class="flex items-center gap-2.5 shrink-0 pr-2">
+            <span class="material-symbols-outlined text-[20px] text-primary-magenta" aria-hidden="true">autorenew</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black whitespace-nowrap">7-Day Easy Returns</span>
+          </div>
+          <span class="h-4 w-px bg-champagne-gold/50 shrink-0" aria-hidden="true"></span>
+          <div class="flex items-center gap-2.5 shrink-0 pr-2">
+            <span class="material-symbols-outlined text-[20px] text-primary-magenta" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black whitespace-nowrap">Skin-Safe &amp; Anti-Tarnish</span>
+          </div>
+          <span class="h-4 w-px bg-champagne-gold/50 shrink-0" aria-hidden="true"></span>
+          <div class="flex items-center gap-2.5 shrink-0">
+            <span class="material-symbols-outlined text-[20px] text-primary-magenta" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-ink-black whitespace-nowrap">Cash on Delivery</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle Brand Signature Footer Cue -->
+      <div class="py-5 px-4 text-center bg-ivory-white">
+        <p data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-muted-plum">
+          Strong • Real • Beautiful — <span data-design-text-token="script-sm" class="font-script text-script-sm normal-case tracking-normal text-deep-berry">by Sayra</span>
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Sticky header soft shadow on scroll
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 8) {
+          header.classList.add('shadow-[0_8px_28px_rgba(142,26,92,0.08)]');
+        } else {
+          header.classList.remove('shadow-[0_8px_28px_rgba(142,26,92,0.08)]');
+        }
+      }, { passive: true });
+
+      // Mobile drawer toggle
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+      menuToggle.addEventListener('click', function () {
+        const isOpen = !mobileDrawer.hasAttribute('hidden');
+        if (isOpen) {
+          mobileDrawer.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileDrawer.removeAttribute('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      // Announcement bar rotation
+      const announcements = [
+        'FREE SHIPPING ON ORDERS ABOVE ₹499',
+        'FESTIVE EDIT IS LIVE ✨',
+        'COD AVAILABLE ACROSS INDIA'
+      ];
+      let announcementIndex = 0;
+      const announcementEl = document.getElementById('announcement-text');
+      setInterval(function () {
+        announcementEl.style.opacity = '0';
+        setTimeout(function () {
+          announcementIndex = (announcementIndex + 1) % announcements.length;
+          announcementEl.textContent = announcements[announcementIndex];
+          announcementEl.style.opacity = '1';
+        }, 200);
+      }, 3600);
+
+      // Hero Carousel (auto-slide every 5s + swipe + dots)
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('[data-slide-dot]');
+      let currentSlide = 0;
+      let autoTimer = null;
+
+      function goToSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, idx) {
+          if (idx === currentSlide) {
+            slide.classList.add('is-active', 'opacity-100', 'translate-x-0', 'z-10');
+            slide.classList.remove('opacity-0', 'translate-x-6', 'pointer-events-none', 'z-0');
+          } else {
+            slide.classList.remove('is-active', 'opacity-100', 'translate-x-0', 'z-10');
+            slide.classList.add('opacity-0', 'translate-x-6', 'pointer-events-none', 'z-0');
+          }
+        });
+        dots.forEach(function (dot, idx) {
+          if (idx === currentSlide) {
+            dot.classList.add('w-7', 'bg-primary-magenta');
+            dot.classList.remove('w-2', 'bg-blush-border');
+            dot.setAttribute('aria-selected', 'true');
+          } else {
+            dot.classList.remove('w-7', 'bg-primary-magenta');
+            dot.classList.add('w-2', 'bg-blush-border');
+            dot.setAttribute('aria-selected', 'false');
+          }
+        });
+      }
+
+      function startAutoSlide() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(function () {
+          goToSlide(currentSlide + 1);
+        }, 5000);
+      }
+
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          goToSlide(Number(dot.getAttribute('data-slide-dot')));
+          startAutoSlide();
+        });
+      });
+
+      // Touch swipe support
+      const carousel = document.getElementById('hero-carousel');
+      let touchStartX = 0;
+      carousel.addEventListener('touchstart', function (e) {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      carousel.addEventListener('touchend', function (e) {
+        const diff = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diff) > 40) {
+          goToSlide(diff < 0 ? currentSlide + 1 : currentSlide - 1);
+          startAutoSlide();
+        }
+      }, { passive: true });
+
+      startAutoSlide();
+    })();
+  </script>
+
+
+</body></html>

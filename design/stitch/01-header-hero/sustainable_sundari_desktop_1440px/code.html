@@ -1,0 +1,456 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sustainable Sundari by Sayra — Desktop</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-magenta': '#C2187A',
+        'on-primary-magenta': '#FFFFFF',
+        'deep-berry': '#8E1A5C',
+        'on-deep-berry': '#FFFFFF',
+        'blush-pink': '#F8D7E3',
+        'on-blush-pink': '#1F1A1D',
+        'petal-mist': '#FDF1F5',
+        'on-petal-mist': '#1F1A1D',
+        'ivory-white': '#FFFFFF',
+        'on-ivory-white': '#1F1A1D',
+        'ink-black': '#1F1A1D',
+        'champagne-gold': '#C9A46A',
+        'muted-plum': '#534248',
+        'subtle-rose': '#6C5A60',
+        'rose-hairline': '#F5DCE3',
+        'blush-border': '#D8C0C8',
+        'light-primary': '#C2187A',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#8E1A5C',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1F1A1D',
+        'light-surface-container-low': '#FDF1F5',
+        'light-surface-container': '#F8D7E3',
+        'light-outline': '#A39097',
+        'light-outline-variant': '#F5DCE3',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '16px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'script': ['"Great Vibes"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-accent': ['28px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'script-sm': ['20px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-caps': ['12px', { lineHeight: '16px', letterSpacing: '1.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'nav-underline': '250ms',
+        'hero-slide': '600ms',
+        'ken-burns': '7000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'nav-underline': '0ms',
+        'hero-slide': '0ms',
+        'ken-burns': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'nav-underline': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'hero-slide': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'ken-burns': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    [hidden] { display: none !important; }
+
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: #C2187A;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    @keyframes kenBurns {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.06); }
+    }
+    .hero-slide.is-active .hero-ken-burns {
+      animation: kenBurns 7s ease-out forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-slide.is-active .hero-ken-burns { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-ivory-white text-ink-black font-body antialiased selection:bg-blush-pink selection:text-deep-berry">
+  <div class="min-h-[1024px] flex flex-col bg-ivory-white relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. ANNOUNCEMENT BAR (32px, Primary Magenta, auto-rotating) -->
+    <div role="region" aria-label="Store announcements" data-component-id="banner-info" data-component-type="banner" data-component-variant="info" class="w-full min-h-[32px] px-8 py-1.5 bg-primary-magenta text-on-primary-magenta flex items-center justify-center text-center relative z-50">
+      <p id="announcement-text" data-design-text-token="label-caps" class="font-label text-label-caps uppercase transition-opacity duration-state-change ease-state-change">FREE SHIPPING ON ORDERS ABOVE ₹499</p>
+    </div>
+
+    <!-- 2. STICKY DESKTOP HEADER (1440px) -->
+    <header id="site-header" class="sticky top-0 z-40 w-full bg-ivory-white border-b border-rose-hairline transition-shadow duration-state-change ease-state-change">
+      <div class="max-w-[1440px] mx-auto px-12 h-20 flex items-center justify-between gap-8">
+        <!-- Left: Logo "Sustainable Sundari by Sayra" -->
+        <a href="#" aria-label="Sustainable Sundari by Sayra Home" class="flex items-end gap-2.5 shrink-0 py-1">
+          <div class="flex flex-col items-start leading-none">
+            <span data-design-text-token="script-sm" class="font-script text-script-sm text-deep-berry -mb-1">Sustainable</span>
+            <span class="inline-flex items-center gap-1.5">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary-magenta tracking-tight">Sundari</span>
+              <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true" class="shrink-0">
+                <path d="M6 0.5L11.5 6L6 11.5L0.5 6L6 0.5Z" stroke="#C9A46A" stroke-width="1.2" fill="#FDF1F5"></path>
+              </svg>
+            </span>
+          </div>
+          <span data-design-text-token="script-sm" class="font-script text-script-sm text-subtle-rose pb-0.5">by Sayra</span>
+        </a>
+
+        <!-- Center Nav -->
+        <nav aria-label="Primary navigation" class="flex items-center gap-7">
+          <a href="#" data-design-text-token="label-lg" class="nav-link is-active font-label text-label-lg text-primary-magenta">Home</a>
+          <a href="#" data-design-text-token="label-lg" class="nav-link font-label text-label-lg text-ink-black hover:text-primary-magenta transition-colors duration-state-change">Necklaces</a>
+          <a href="#" data-design-text-token="label-lg" class="nav-link font-label text-label-lg text-ink-black hover:text-primary-magenta transition-colors duration-state-change">Earrings</a>
+          <a href="#" data-design-text-token="label-lg" class="nav-link font-label text-label-lg text-ink-black hover:text-primary-magenta transition-colors duration-state-change">Bracelets</a>
+          <a href="#" data-design-text-token="label-lg" class="nav-link font-label text-label-lg text-ink-black hover:text-primary-magenta transition-colors duration-state-change">Rings</a>
+          <a href="#" data-design-text-token="label-lg" class="nav-link font-label text-label-lg text-ink-black hover:text-primary-magenta transition-colors duration-state-change">New Arrivals</a>
+          <a href="#" data-design-text-token="label-lg" class="nav-link font-label text-label-lg text-ink-black hover:text-primary-magenta transition-colors duration-state-change">About</a>
+        </nav>
+
+        <!-- Right: Search, Account, Wishlist, Cart -->
+        <div class="flex items-center gap-1 shrink-0">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search jewellery" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">search</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="My account" class="inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">person</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Wishlist, 2 items" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">favorite</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1.5 right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-primary-magenta text-on-primary-magenta tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md leading-none">2</span>
+            </span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag, 1 item" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full text-ink-black hover:bg-petal-mist hover:text-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1.5 right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-primary-magenta text-on-primary-magenta tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md leading-none">1</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 3. HERO BANNER CAROUSEL (16:7 aspect ratio on desktop, content LEFT, photo RIGHT) -->
+      <section aria-label="Featured collections" class="relative w-full bg-petal-mist overflow-hidden">
+        <!-- Soft watercolor blush glow & faint botanical leaf line-art (5-10% opacity) -->
+        <div class="pointer-events-none absolute -top-24 -left-24 w-[420px] h-[420px] rounded-full bg-blush-pink/30 blur-3xl"></div>
+        <svg class="pointer-events-none absolute bottom-4 left-6 w-52 h-52 opacity-[0.08] z-10" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+          <path d="M25 175C48 135 76 102 115 82M115 82C92 80 72 92 58 112M115 82C118 58 134 38 158 28M115 82L152 128" stroke="#C2187A" stroke-width="1.2" stroke-linecap="round"></path>
+          <path d="M72 132C88 136 106 130 120 116" stroke="#C9A46A" stroke-width="1" stroke-linecap="round"></path>
+        </svg>
+
+        <div id="hero-carousel" class="relative w-full max-w-[1440px] mx-auto aspect-[16/7]">
+          <!-- Slide 1: The Festive Edit -->
+          <article class="hero-slide is-active absolute inset-0 grid grid-cols-12 items-stretch transition-all duration-hero-slide ease-hero-slide opacity-100 translate-x-0 z-10">
+            <!-- Left Content Block -->
+            <div class="col-span-5 flex flex-col justify-center pl-16 pr-8 py-12 relative z-10">
+              <div class="flex flex-col items-start gap-4">
+                <div class="inline-flex items-center gap-3">
+                  <span data-design-text-token="script-accent" class="font-script text-script-accent text-primary-magenta leading-none">new</span>
+                  <span class="h-px w-10 bg-champagne-gold" aria-hidden="true"></span>
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-deep-berry">The Festive Edit</span>
+                </div>
+                <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-deep-berry text-balance">
+                  Shine in Every Celebration
+                </h1>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink-black text-pretty max-w-md">
+                  Handpicked festive jewellery that feels like you.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <a href="#" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-7 py-3 rounded-full bg-primary-magenta text-on-primary-magenta hover:bg-deep-berry transition-colors duration-state-change ease-state-change shadow-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Festive</span>
+                  </a>
+                  <a href="#" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[44px] px-7 py-3 rounded-full bg-ivory-white text-deep-berry border border-deep-berry hover:bg-blush-pink/40 transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Collection</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Editorial Photo -->
+            <div class="col-span-7 p-6 pl-0 relative">
+              <div class="w-full h-full rounded-xl overflow-hidden shadow-[0_12px_36px_rgba(142,26,92,0.08)]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDttdsNbraRIBwyin-buLoiIKXnI0KjSgAMx6huYuaXwpx_0__n3GwuehRrbdouRGN-a8cBmvxtgZlTRB4y6QjHQDBNUurCljazXvhofAAGRIRi8iaYUpQ6JA2Z3mX7fV9N77K1ug4OcSDTF5qdCNIEoBtjyDN8uquxEWPmgt8lkF6FWhGwEirHg3ymk-g14-IlqktAOejvMNDjU18DkdycWB-rJ0lAf3EJHCWwSWbtSL5imYYgpjAOc60" alt="Indian woman in blush pink saree wearing a gemstone necklace" class="hero-ken-burns w-full h-full object-cover object-[center_20%]">
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: Everyday Elegance -->
+          <article class="hero-slide absolute inset-0 grid grid-cols-12 items-stretch transition-all duration-hero-slide ease-hero-slide opacity-0 translate-x-8 pointer-events-none z-0">
+            <div class="col-span-5 flex flex-col justify-center pl-16 pr-8 py-12 relative z-10">
+              <div class="flex flex-col items-start gap-4">
+                <div class="inline-flex items-center gap-3">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-primary-magenta">Everyday Elegance</span>
+                  <span class="h-px w-10 bg-champagne-gold" aria-hidden="true"></span>
+                </div>
+                <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-deep-berry text-balance">
+                  Strong. Real. Beautiful.
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink-black text-pretty max-w-md">
+                  Lightweight daily-wear pieces under ₹999.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <a href="#" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-7 py-3 rounded-full bg-primary-magenta text-on-primary-magenta hover:bg-deep-berry transition-colors duration-state-change ease-state-change shadow-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Daily Wear</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-7 p-6 pl-0 relative">
+              <div class="w-full h-full rounded-xl overflow-hidden shadow-[0_12px_36px_rgba(142,26,92,0.08)]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5PGBXQEZfVjd5p7Mq1bWGU9kXFih1Z8V8rYWnNZMJp2HtRJIrhHMuGtlZa8ifOLaSiC7Xop3PGqCrbRNvKVuVehDD4A7pbFcGDxZ-PXtqY3zwsLvjzTaz9oNC_xmxzMQB86LmIkzZMPgFA4yL7h5ZjCG66p0AWk0xEu3ebQpYgwg6EsVKmNrBH93EbjynfsUsnPFypVBKtfaf0hxzEwl6mLjx9Fg9DQHxhXiL_DWVnvtCVHanaEvS6I_RtTdvAA" alt="Close-up of dainty gold-tone layered necklaces and huggie earrings" class="hero-ken-burns w-full h-full object-cover object-[center_25%]">
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: Gift Her Sparkle -->
+          <article class="hero-slide absolute inset-0 grid grid-cols-12 items-stretch transition-all duration-hero-slide ease-hero-slide opacity-0 translate-x-8 pointer-events-none z-0">
+            <div class="col-span-5 flex flex-col justify-center pl-16 pr-8 py-12 relative z-10">
+              <div class="flex flex-col items-start gap-4">
+                <div class="inline-flex items-center gap-3">
+                  <span data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-primary-magenta">Gift Her Sparkle</span>
+                  <span class="h-px w-10 bg-champagne-gold" aria-hidden="true"></span>
+                </div>
+                <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-deep-berry text-balance">
+                  Gifts She&#39;ll Treasure
+                </h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-ink-black text-pretty max-w-md">
+                  Skin-safe, anti-tarnish, beautifully packed.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                  <a href="#" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center min-h-[44px] px-7 py-3 rounded-full bg-primary-magenta text-on-primary-magenta hover:bg-deep-berry transition-colors duration-state-change ease-state-change shadow-sm">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Shop Gifts</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-7 p-6 pl-0 relative">
+              <div class="w-full h-full rounded-xl overflow-hidden shadow-[0_12px_36px_rgba(142,26,92,0.08)]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDleci--5c114RrgNujPmSb1sKoYta2u0jMKiachtuIecUBDAo63QhkdIHujaQqm7VB7V_Q_4Xvf0IVASIY0T5Qkwum3quw3o470Hb1sRiWzmNPpK9s79v521l4Z4jldXCgUt_r0c8RXYqkZT1ZAeb6qaXFQ1xZM8uSCWKIz5jTFm-n2pfjb7D4MvHwqJdS_PHHF7MDYuWPoVYkLuF2pNZm_SkWBZO5_4Ong2MqKuM79pHwY0DgFV46eZ3n" alt="Jewellery flat-lay on blush satin with rose petals and gift box" class="hero-ken-burns w-full h-full object-cover object-center">
+              </div>
+            </div>
+          </article>
+
+          <!-- Controls: Pill-shaped progress dots bottom-left -->
+          <div class="absolute bottom-8 left-16 z-20 flex items-center gap-2.5" role="tablist" aria-label="Hero slides">
+            <button type="button" role="tab" aria-selected="true" aria-label="Slide 1: The Festive Edit" data-slide-dot="0" class="h-2 w-8 rounded-full bg-primary-magenta transition-all duration-state-change"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Slide 2: Everyday Elegance" data-slide-dot="1" class="h-2 w-2 rounded-full bg-blush-border hover:bg-deep-berry transition-all duration-state-change"></button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Slide 3: Gift Her Sparkle" data-slide-dot="2" class="h-2 w-2 rounded-full bg-blush-border hover:bg-deep-berry transition-all duration-state-change"></button>
+          </div>
+
+          <!-- Desktop-only thin circular arrow buttons -->
+          <div class="absolute bottom-7 right-12 z-20 flex items-center gap-3">
+            <button id="hero-prev" data-component-id="button-icon-carousel" data-component-type="button" data-component-variant="icon" type="button" aria-label="Previous slide" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-ivory-white border border-rose-hairline text-deep-berry hover:bg-petal-mist hover:border-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change shadow-sm">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chevron_left</span>
+            </button>
+            <button id="hero-next" data-component-id="button-icon-carousel" data-component-type="button" data-component-variant="icon" type="button" aria-label="Next slide" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-ivory-white border border-rose-hairline text-deep-berry hover:bg-petal-mist hover:border-primary-magenta focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-magenta transition-colors duration-state-change ease-state-change shadow-sm">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TRUST STRIP (directly under hero, Petal Mist background) -->
+      <section aria-label="Brand promises" class="bg-petal-mist border-y border-rose-hairline py-5">
+        <div class="max-w-[1440px] mx-auto px-12 grid grid-cols-4 items-center gap-6">
+          <div class="flex items-center justify-center gap-3 border-r border-champagne-gold/40 pr-4">
+            <span class="material-symbols-outlined text-[22px] text-primary-magenta" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-ink-black">Free Shipping above ₹499</span>
+          </div>
+          <div class="flex items-center justify-center gap-3 border-r border-champagne-gold/40 pr-4">
+            <span class="material-symbols-outlined text-[22px] text-primary-magenta" aria-hidden="true">autorenew</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-ink-black">7-Day Easy Returns</span>
+          </div>
+          <div class="flex items-center justify-center gap-3 border-r border-champagne-gold/40 pr-4">
+            <span class="material-symbols-outlined text-[22px] text-primary-magenta" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-ink-black">Skin-Safe &amp; Anti-Tarnish</span>
+          </div>
+          <div class="flex items-center justify-center gap-3">
+            <span class="material-symbols-outlined text-[22px] text-primary-magenta" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-ink-black">Cash on Delivery</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle Tagline Band -->
+      <div class="py-6 px-12 text-center bg-ivory-white">
+        <p data-design-text-token="label-caps" class="font-label text-label-caps uppercase text-muted-plum">
+          Jewellery that feels like YOU  •  Strong • Real • Beautiful
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Sticky header soft shadow on scroll
+      const header = document.getElementById('site-header');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 8) {
+          header.classList.add('shadow-[0_8px_28px_rgba(142,26,92,0.08)]');
+        } else {
+          header.classList.remove('shadow-[0_8px_28px_rgba(142,26,92,0.08)]');
+        }
+      }, { passive: true });
+
+      // Announcement bar rotation
+      const announcements = [
+        'FREE SHIPPING ON ORDERS ABOVE ₹499',
+        'FESTIVE EDIT IS LIVE ✨',
+        'COD AVAILABLE ACROSS INDIA'
+      ];
+      let announcementIndex = 0;
+      const announcementEl = document.getElementById('announcement-text');
+      setInterval(function () {
+        announcementEl.style.opacity = '0';
+        setTimeout(function () {
+          announcementIndex = (announcementIndex + 1) % announcements.length;
+          announcementEl.textContent = announcements[announcementIndex];
+          announcementEl.style.opacity = '1';
+        }, 200);
+      }, 3600);
+
+      // Hero Carousel (auto-slide every 5s + desktop arrows + dots)
+      const slides = document.querySelectorAll('.hero-slide');
+      const dots = document.querySelectorAll('[data-slide-dot]');
+      let currentSlide = 0;
+      let autoTimer = null;
+
+      function goToSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, idx) {
+          if (idx === currentSlide) {
+            slide.classList.add('is-active', 'opacity-100', 'translate-x-0', 'z-10');
+            slide.classList.remove('opacity-0', 'translate-x-8', 'pointer-events-none', 'z-0');
+          } else {
+            slide.classList.remove('is-active', 'opacity-100', 'translate-x-0', 'z-10');
+            slide.classList.add('opacity-0', 'translate-x-8', 'pointer-events-none', 'z-0');
+          }
+        });
+        dots.forEach(function (dot, idx) {
+          if (idx === currentSlide) {
+            dot.classList.add('w-8', 'bg-primary-magenta');
+            dot.classList.remove('w-2', 'bg-blush-border');
+            dot.setAttribute('aria-selected', 'true');
+          } else {
+            dot.classList.remove('w-8', 'bg-primary-magenta');
+            dot.classList.add('w-2', 'bg-blush-border');
+            dot.setAttribute('aria-selected', 'false');
+          }
+        });
+      }
+
+      function startAutoSlide() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(function () {
+          goToSlide(currentSlide + 1);
+        }, 5000);
+      }
+
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          goToSlide(Number(dot.getAttribute('data-slide-dot')));
+          startAutoSlide();
+        });
+      });
+
+      document.getElementById('hero-prev').addEventListener('click', function () {
+        goToSlide(currentSlide - 1);
+        startAutoSlide();
+      });
+
+      document.getElementById('hero-next').addEventListener('click', function () {
+        goToSlide(currentSlide + 1);
+        startAutoSlide();
+      });
+
+      startAutoSlide();
+    })();
+  </script>
+
+
+</body></html>

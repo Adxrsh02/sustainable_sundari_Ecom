@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+.next
+.open-next
+.wrangler
+node_modules
+public/images
+lib/images.generated.ts
+cloudflare-env.d.ts
+design

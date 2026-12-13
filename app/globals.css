@@ -1,0 +1,177 @@
+/* Only scan our source: never the Stitch HTML in design/ (it would ship unused CSS). */
+@import "tailwindcss" source(none);
+@source "../app";
+@source "../components";
+@source "../lib";
+
+/* ---------- Brand tokens (mirrors design/stitch/01-header-hero tailwind config) ---------- */
+@theme {
+  --color-primary-magenta: #c2187a;
+  --color-on-primary-magenta: #ffffff;
+  --color-deep-berry: #8e1a5c;
+  --color-on-deep-berry: #ffffff;
+  --color-blush-pink: #f8d7e3;
+  --color-petal-mist: #fdf1f5;
+  --color-ivory-white: #ffffff;
+  --color-ink-black: #1f1a1d;
+  --color-champagne-gold: #c9a46a;
+  --color-muted-plum: #534248;
+  --color-subtle-rose: #6c5a60;
+  --color-rose-hairline: #f5dce3;
+  --color-blush-border: #d8c0c8;
+  --color-outline: #a39097;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 16px;
+  --spacing-page-margin-desktop: 64px;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 64px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 48px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-lg-mobile--font-weight: 600;
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+  --text-script-accent: 28px;
+  --text-script-accent--line-height: 34px;
+  --text-script-accent--letter-spacing: 0.5px;
+  --text-script-accent--font-weight: 400;
+  --text-script-sm: 20px;
+  --text-script-sm--line-height: 24px;
+  --text-script-sm--letter-spacing: 0.25px;
+  --text-script-sm--font-weight: 400;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 500;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.5px;
+  --text-label-md--font-weight: 500;
+  --text-label-caps: 12px;
+  --text-label-caps--line-height: 16px;
+  --text-label-caps--letter-spacing: 1.6px;
+  --text-label-caps--font-weight: 500;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-header: 0 8px 28px rgba(142, 26, 92, 0.08);
+  --shadow-card: 0 12px 36px rgba(142, 26, 92, 0.08);
+
+  --animate-ken-burns: ken-burns 7s ease-out forwards;
+  @keyframes ken-burns {
+    from {
+      transform: scale(1);
+    }
+    to {
+      transform: scale(1.06);
+    }
+  }
+}
+
+/* Font families come from next/font CSS variables set on <html>. */
+@theme inline {
+  --font-headline: var(--font-playfair), Georgia, serif;
+  --font-script: var(--font-great-vibes), cursive;
+  --font-body: var(--font-poppins), system-ui, sans-serif;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5rem; /* sticky header */
+  }
+  body {
+    @apply bg-ivory-white font-body text-ink-black antialiased selection:bg-blush-pink selection:text-deep-berry;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary-magenta);
+    outline-offset: 2px;
+  }
+}
+
+/* Desktop nav: 1.5px magenta underline reveals left -> right (250ms). */
+@layer components {
+  .nav-link {
+    position: relative;
+  }
+  .nav-link::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: -4px;
+    height: 1.5px;
+    background-color: var(--color-primary-magenta);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 250ms var(--ease-silk);
+  }
+  :hover > .nav-link::after,
+  .nav-link[data-active]::after {
+    transform: scaleX(1);
+  }
+}
+
+/* Lenis (inlined from lenis/dist/lenis.css so no extra stylesheet is requested). */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

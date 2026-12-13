@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# build output
+.next/
+.open-next/
+.wrangler/
+/out/
+/build
+/coverage
+
+# secrets and local env (never commit)
+.env*
+.dev.vars*
+!.dev.vars.example
+*.pem
+*.key
+
+# logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# raw source photos (76 MB, over the 50 MB limit for this repo).
+# Keep a backup elsewhere. The optimized files in public/images/ ARE committed.
+/images/
+
+# generated
+*.tsbuildinfo
+next-env.d.ts
