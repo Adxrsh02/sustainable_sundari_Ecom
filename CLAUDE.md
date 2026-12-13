@@ -33,7 +33,6 @@ Values: Strong • Real • Beautiful.
 | `pnpm optimize-images`                         | Regenerate `public/images/**` + `lib/images.generated.ts` from `images/**`  |
 | `pnpm lint` / `pnpm typecheck` / `pnpm format` | ESLint (flat config + prettier) / tsc / Prettier (+ tailwind class sorting) |
 | `pnpm cf-typegen`                              | Regenerate `cloudflare-env.d.ts` after editing `wrangler.jsonc`             |
-| `pnpm run deploy`                              | Deploy to Cloudflare. **Only when the user asks.**                          |
 
 ## Brand tokens (`app/globals.css` → Tailwind utilities)
 
@@ -66,7 +65,7 @@ components/home/      home sections (chips, hero carousel, trust strip, tagline)
 components/ui/        Picture, shared primitives
 components/icons/     inline Material Symbols (weight 300) SVGs. Add icons here; never load an icon font.
 lib/                  site data (site.ts), jsonld.ts, cx.ts, images.generated.ts (generated; do not edit)
-images/               SOURCE photos (committed). Replace a file here, then run `pnpm optimize-images`.
+images/               SOURCE photos (not in git, 76 MB; keep a backup). Replace a file here, then run `pnpm optimize-images`.
 public/images/        GENERATED AVIF/WebP/JPEG (committed), served with 1-year immutable cache
 scripts/              optimize-images.mjs
 design/stitch/        Stitch exports (reference only; excluded from Tailwind scanning and lint)
@@ -101,8 +100,14 @@ design/stitch/        Stitch exports (reference only; excluded from Tailwind sca
 ## SEO
 
 - Root metadata and the Organization JSON-LD are in `app/layout.tsx` / `lib/jsonld.ts`. Each page sets `alternates.canonical`.
-- Set `NEXT_PUBLIC_SITE_URL` to the production origin before deploying (`metadataBase`, OG URLs, JSON-LD). Add social profile URLs to `sameAs` in `lib/jsonld.ts`.
+- Set `NEXT_PUBLIC_SITE_URL` to the production origin in the Cloudflare build settings (`metadataBase`, OG URLs, JSON-LD). Add social profile URLs to `sameAs` in `lib/jsonld.ts`.
 
 ## Git
 
-- Default branch `main`, remote `origin` = github.com/Adxrsh02/sustainable_sundari_Ecom. **Never push or deploy without asking.**
+- Default branch `main`, remote `origin` = github.com/Adxrsh02/sustainable_sundari_Ecom.
+
+## Deploy and finishing a task
+
+- **Never run `wrangler deploy` locally**, nor `pnpm run deploy` / `opennextjs-cloudflare deploy`. Cloudflare deploys the Worker `sustainable-sundari-ecom` from GitHub on every push to `main`.
+- After each finished task: run `pnpm lint`, `pnpm typecheck` and `pnpm build`; only if all pass, commit and push to `main`. This is standing permission to push, and every push goes live.
+- Live site: https://sustainable-sundari-ecom.10peakstudios.workers.dev

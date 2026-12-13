@@ -4,21 +4,21 @@
 
 A mobile-first e-commerce storefront for an Indian affordable-luxury jewellery brand: skin-safe, anti-tarnish necklaces, earrings, bracelets and rings for the modern woman.
 
-**Live preview:** _coming soon_ <!-- TODO: add the Cloudflare Workers URL after the first deploy -->
+**Live preview:** https://sustainable-sundari-ecom.10peakstudios.workers.dev
 
 ## Tech stack
 
-| Layer          | Technology                                      | Status                         |
-| -------------- | ----------------------------------------------- | ------------------------------ |
-| Framework      | Next.js 16 (App Router, Server Components)      | In use                         |
-| Language       | TypeScript (strict)                             | In use                         |
-| Styling        | Tailwind CSS v4                                 | In use                         |
-| Smooth scroll  | Lenis (mouse and trackpad only)                 | In use                         |
-| Hosting        | Cloudflare Workers via `@opennextjs/cloudflare` | Runs locally, not yet deployed |
-| Database       | Cloudflare D1                                   | Planned                        |
-| Object storage | Cloudflare R2                                   | Planned                        |
-| Authentication | Auth.js (Google)                                | Planned                        |
-| Payments       | Razorpay                                        | Planned                        |
+| Layer          | Technology                                      | Status         |
+| -------------- | ----------------------------------------------- | -------------- |
+| Framework      | Next.js 16 (App Router, Server Components)      | In use         |
+| Language       | TypeScript (strict)                             | In use         |
+| Styling        | Tailwind CSS v4                                 | In use         |
+| Smooth scroll  | Lenis (mouse and trackpad only)                 | In use         |
+| Hosting        | Cloudflare Workers via `@opennextjs/cloudflare` | Live (preview) |
+| Database       | Cloudflare D1                                   | Planned        |
+| Object storage | Cloudflare R2                                   | Planned        |
+| Authentication | Auth.js (Google)                                | Planned        |
+| Payments       | Razorpay                                        | Planned        |
 
 ## Features
 
@@ -33,10 +33,11 @@ A mobile-first e-commerce storefront for an Indian affordable-luxury jewellery b
 - [x] Image pipeline (AVIF, WebP, JPEG)
 - [x] SEO basics: metadata, Open Graph, Organization JSON-LD
 - [x] Cloudflare Workers build and local preview
+- [x] Live preview on Cloudflare Workers, deployed from GitHub
 
 ### Roadmap
 
-- [ ] First production deploy and custom domain
+- [ ] Custom domain
 - [ ] "Shop by Collection" section
 - [ ] Product catalogue and product pages (D1)
 - [ ] Product media on R2
@@ -89,17 +90,16 @@ Put local values in `.env.local`. Env files are ignored by git; never commit sec
 
 ## Scripts
 
-| Command                | Description                                                                                           |
-| ---------------------- | ----------------------------------------------------------------------------------------------------- |
-| `pnpm dev`             | Development server on port 3000                                                                       |
-| `pnpm build`           | Production Next.js build (`pnpm start` serves it)                                                     |
-| `pnpm preview`         | Build with OpenNext and run in the local Workers runtime (port 8787)                                  |
-| `pnpm run deploy`      | Build and deploy to Cloudflare Workers (`run` is required: `pnpm deploy` is a different pnpm command) |
-| `pnpm optimize-images` | Regenerate optimized images from the source photos                                                    |
-| `pnpm lint`            | ESLint                                                                                                |
-| `pnpm typecheck`       | TypeScript check                                                                                      |
-| `pnpm format`          | Prettier                                                                                              |
-| `pnpm cf-typegen`      | Regenerate Cloudflare binding types                                                                   |
+| Command                | Description                                                          |
+| ---------------------- | -------------------------------------------------------------------- |
+| `pnpm dev`             | Development server on port 3000                                      |
+| `pnpm build`           | Production Next.js build (`pnpm start` serves it)                    |
+| `pnpm preview`         | Build with OpenNext and run in the local Workers runtime (port 8787) |
+| `pnpm optimize-images` | Regenerate optimized images from the source photos                   |
+| `pnpm lint`            | ESLint                                                               |
+| `pnpm typecheck`       | TypeScript check                                                     |
+| `pnpm format`          | Prettier                                                             |
+| `pnpm cf-typegen`      | Regenerate Cloudflare binding types                                  |
 
 ## Image pipeline
 
@@ -117,18 +117,22 @@ Measured on a mid-range Android phone over Slow 4G:
 | Interaction to Next Paint (INP) | < 200 ms |
 | Cumulative Layout Shift (CLS)   | < 0.1    |
 
-## Deployment
+## Deploy = git push to main
 
-The project is configured for Cloudflare Workers but has not been deployed yet.
+Live site: https://sustainable-sundari-ecom.10peakstudios.workers.dev
 
-1. Sign in: `pnpm exec wrangler login`
-2. Set `NEXT_PUBLIC_SITE_URL` to the production URL.
-3. Check the production build in the Workers runtime: `pnpm preview`
-4. Deploy: `pnpm run deploy`
+The GitHub repository is connected to the Cloudflare Worker `sustainable-sundari-ecom`. Every push to `main` builds and deploys it automatically. **Do not run `wrangler deploy` or the `deploy` script locally.**
+
+1. Check your changes: `pnpm lint && pnpm typecheck && pnpm build`
+2. For changes that affect the server or configuration, also run `pnpm preview` (local Workers runtime).
+3. `git commit` and `git push origin main`
+4. Watch the build in the Cloudflare dashboard under Workers & Pages, then check the live site.
 
 Notes:
 
-- OpenNext recommends building on Linux or WSL; Windows works but is not fully supported.
+- The Worker name in `wrangler.jsonc` must stay `sustainable-sundari-ecom`.
+- Build-time variables such as `NEXT_PUBLIC_SITE_URL` belong in the Cloudflare build settings.
+- OpenNext recommends Linux or WSL; on Windows it works but is not fully supported.
 - Do not enable Next.js `cacheComponents`. On Workers it currently makes every page return 500.
 
 ## License
